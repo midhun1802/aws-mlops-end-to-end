@@ -1,0 +1,41 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ========================
+# Environment variables
+# ========================
+.env
+.env.*
+
+# ========================
+# Data & ML artifacts
+# ========================
+data/raw/
+data/processed/
+artifacts/
+mlruns/
+
+# ========================
+# AWS / Secrets
+# ========================
+*.pem
+*.key
+.aws/
+
+# ========================
+# OS / IDE
+# ========================
+.DS_Store
+.vscode/
+.idea/
